@@ -2,13 +2,6 @@ import React from "react";
 import { Link, useNavigate } from "react-router-dom";
 
 const Layout = ({ children }) => {
-  const navigate = useNavigate();
-  const today = new Date().toLocaleDateString("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  });
-
   return (
     <div className="min-h-screen flex flex-col">
       <header>
